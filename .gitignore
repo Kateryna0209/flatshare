@@ -1,0 +1,7 @@
+node_modules/
+.expo/
+.expo-export/
+dist/
+web-build/
+npm-debug.log*
+.DS_Store
